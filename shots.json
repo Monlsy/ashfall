@@ -1,0 +1,22 @@
+[
+  {
+    "name": "01-title.jpg",
+    "query": "?shot=title&seed=4242",
+    "description": "标题画面：ASHFALL 徽标、落日与正在风化的世界；按 Enter 或点击开始。"
+  },
+  {
+    "name": "02-gameplay.jpg",
+    "query": "?shot=build&seed=4242",
+    "description": "游戏进行中：玩家在风化的地表用星金封印房屋，持有 4/6 星金；HUD 显示深度、熵值与合成条。"
+  },
+  {
+    "name": "03-decay-shaft.jpg",
+    "query": "?shot=decay&seed=4242",
+    "description": "细节：被风化侵蚀的竖井、裂石与星金矿脉，灰烬边缘和发光菌展示方块的老化链。"
+  },
+  {
+    "name": "04-win.jpg",
+    "query": "?shot=win&seed=4242",
+    "description": "胜利画面：六块星金点亮永恒信标，光柱升起；结算显示 01:52、深度 62 m、封印 27 个方块。"
+  }
+]
